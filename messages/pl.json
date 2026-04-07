@@ -1,0 +1,211 @@
+{
+  "nav": {
+    "work": "Work",
+    "pricing": "Pricing",
+    "process": "Process",
+    "about": "About",
+    "contact": "Contact",
+    "cta": "Book a Call"
+  },
+  "hero": {
+    "tagline": "We build websites that get clients.",
+    "sub": "Premium web design for businesses that want to stand out — demo-first, no upfront costs.",
+    "slogans": ["For hair salons.", "For auto shops.", "For SaaS startups.", "For your business."],
+    "cta_primary": "See Our Work",
+    "cta_secondary": "View Packages",
+    "stat_speed": "Page Speed",
+    "stat_speed_val": "98",
+    "stat_mobile": "Mobile Optimized",
+    "stat_launch": "Launch in 7 days"
+  },
+  "services": {
+    "label": "What We Build",
+    "title": "Websites that work as hard as you do",
+    "sub": "Every site we build is fast, mobile-first, and designed to convert visitors into clients.",
+    "items": [
+      {
+        "title": "Hair Salons & Beauty",
+        "desc": "Booking-focused sites that showcase your portfolio and turn visitors into appointments."
+      },
+      {
+        "title": "Auto & Trade Shops",
+        "desc": "Service-led designs that build trust and drive calls from local customers."
+      },
+      {
+        "title": "SaaS & Tech Products",
+        "desc": "Clean, conversion-optimized landing pages for digital products and startups."
+      },
+      {
+        "title": "Local Businesses",
+        "desc": "SEO-ready sites that put you on the map and keep the phone ringing."
+      },
+      {
+        "title": "Restaurants & Cafés",
+        "desc": "Mouth-watering designs with menus, reservations, and Google Maps integration."
+      },
+      {
+        "title": "Freelancers & Agencies",
+        "desc": "Portfolio sites that do the selling for you while you focus on the work."
+      }
+    ]
+  },
+  "portfolio": {
+    "label": "Featured Work",
+    "title": "See what we've built",
+    "sub": "Real demos for real industries — live, fast, and ready to inspire.",
+    "live": "Live Demo",
+    "coming_soon": "Coming Soon"
+  },
+  "pricing": {
+    "label": "Packages",
+    "title": "Simple, transparent pricing",
+    "sub": "No upfront costs. No surprises. Cancel anytime.",
+    "recommended": "Recommended",
+    "setup": "Setup",
+    "monthly": "/ month",
+    "get_started": "Get Started",
+    "book_call": "Book a Call",
+    "plans": {
+      "start": {
+        "name": "Start",
+        "desc": "For businesses just getting online.",
+        "features": [
+          "Up to 5 pages",
+          "Mobile-first design",
+          "Contact form",
+          "Basic SEO setup",
+          "1 revision round",
+          "Launch in 14 days"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "desc": "Our most popular package for growing businesses.",
+        "features": [
+          "Up to 10 pages",
+          "Custom animations",
+          "Booking integration",
+          "Advanced SEO",
+          "3 revision rounds",
+          "Launch in 10 days",
+          "1 month free support"
+        ]
+      },
+      "pro": {
+        "name": "Pro",
+        "desc": "Full-service for established businesses.",
+        "features": [
+          "Unlimited pages",
+          "3D / interactive hero",
+          "CMS integration",
+          "Performance audit",
+          "Unlimited revisions",
+          "Launch in 7 days",
+          "3 months free support",
+          "Monthly analytics report"
+        ]
+      }
+    }
+  },
+  "process": {
+    "label": "How It Works",
+    "title": "From first call to live site",
+    "sub": "A clear, stress-free process — you see exactly what you're getting before you commit.",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Discovery Call",
+        "desc": "We learn about your business, your goals, and the clients you want to attract. No jargon, no hard sell."
+      },
+      {
+        "number": "02",
+        "title": "We Build a Demo",
+        "desc": "Before you pay a cent, we build a working demo of your site. You see the real product, not a mockup."
+      },
+      {
+        "number": "03",
+        "title": "You Review & Refine",
+        "desc": "Give feedback. We make changes until it's exactly right. You're in control the whole time."
+      },
+      {
+        "number": "04",
+        "title": "We Launch",
+        "desc": "Once you're happy, we go live. Fast hosting, SEO-ready, and supported from day one."
+      }
+    ]
+  },
+  "about": {
+    "label": "About Mirai",
+    "title": "We're a small team obsessed with quality.",
+    "sub": "Mirai means 'future' in Japanese. We build the web presence your business deserves — modern, fast, and built to last.",
+    "facts": [
+      { "label": "Based in", "value": "Warsaw, Poland" },
+      { "label": "Clients served", "value": "40+" },
+      { "label": "Model", "value": "Demo-first" },
+      { "label": "Founded", "value": "2023" }
+    ],
+    "values": [
+      {
+        "title": "Clarity",
+        "desc": "No hidden fees, no vague timelines. You always know what you're getting and when."
+      },
+      {
+        "title": "Speed",
+        "desc": "We move fast without cutting corners. Most sites launch within 7–14 days."
+      },
+      {
+        "title": "Reliability",
+        "desc": "We're here after launch. Ongoing support, updates, and a team that picks up the phone."
+      }
+    ]
+  },
+  "faq": {
+    "label": "FAQ",
+    "title": "Common questions",
+    "items": [
+      {
+        "q": "Do I have to pay upfront?",
+        "a": "No. We build your demo first — completely free. You only pay when you're happy with what you see."
+      },
+      {
+        "q": "How long does it take?",
+        "a": "Most sites launch in 7–14 days from the first call, depending on complexity and how quickly you provide content."
+      },
+      {
+        "q": "What if I want changes after launch?",
+        "a": "All plans include ongoing support. Small changes are handled within 24–48 hours."
+      },
+      {
+        "q": "Do you work with clients outside Poland?",
+        "a": "Yes — we work with clients across Europe, Asia, and North America. Everything is handled remotely."
+      },
+      {
+        "q": "What do I need to provide?",
+        "a": "Your logo, some photos if you have them, and an idea of what you want. We handle the rest."
+      },
+      {
+        "q": "Can I cancel my subscription?",
+        "a": "Yes, any time. No lock-in contracts. If you cancel, you keep your site."
+      },
+      {
+        "q": "Do you handle hosting?",
+        "a": "Yes. All plans include fast, reliable hosting with SSL. No separate hosting bill."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Ready to see your new website?",
+    "sub": "Book a free 20-minute call. We'll learn about your business and build you a demo — no commitment required.",
+    "book": "Book a Free Call",
+    "whatsapp": "Chat on WhatsApp",
+    "email": "Send an Email"
+  },
+  "footer": {
+    "tagline": "Building the web presence your business deserves.",
+    "pages": "Pages",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "rights": "All rights reserved."
+  }
+}
